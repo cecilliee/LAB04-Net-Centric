@@ -1,0 +1,84 @@
+[
+  {
+    "id": "mock-2",
+    "title": "The Amazing The Office",
+    "year": 2022,
+    "description": "",
+    "genres": [
+      "Adventure",
+      "Comedy"
+    ],
+    "rating": 8.1,
+    "source": "MockScraper",
+    "last_updated": ""
+  },
+  {
+    "id": "mock-1",
+    "title": "The Office: The Movie",
+    "year": 2021,
+    "description": "",
+    "genres": [
+      "Action",
+      "Comedy"
+    ],
+    "rating": 6.8,
+    "source": "MockScraper",
+    "last_updated": ""
+  },
+  {
+    "id": "tvmaze-39299",
+    "title": "The Singing Office",
+    "year": 2008,
+    "description": "Each week, hosts Joey Fatone and Mel B surprise an office, hold an impromptu audition - in front of their co-workers - to create a team of the five best singers, and help them prepare for their time in the spotlight. Then, it's off to the stage for a choreographed sing-off to earn a spot in the finale and a chance to win $50,000. No office is safe this summer!",
+    "genres": [
+      "Music"
+    ],
+    "rating": 0,
+    "source": "TVMaze",
+    "last_updated": "2025-11-09T14:26:32+07:00"
+  },
+  {
+    "id": "tvmaze-80108",
+    "title": "The Office Movers",
+    "year": 2024,
+    "description": "Everett \u0026amp; Eric Saunders run a dysfunctional office-moving company. The goal is to build the business, sell it \u0026amp; never move furniture again.",
+    "genres": [
+      "Comedy"
+    ],
+    "rating": 0,
+    "source": "TVMaze",
+    "last_updated": "2025-11-09T14:26:32+07:00"
+  },
+  {
+    "id": "tvmaze-58531",
+    "title": "The Office PL",
+    "year": 2021,
+    "description": "The action takes place in Siedlce, at the headquarters of the company dealing in the production of mineral water \"Kropliczanka\". Its president, Michal, is a man devoid of self-reflection, who strives for attention and recognition with every word and gesture. When the company is taken over by a new owner, and employees start to worry about their jobs, only Michal is optimistic about the changes. Business changes are intertwined here with the everyday office life of \"Kropliczanka\" employees.",
+    "genres": [
+      "Comedy"
+    ],
+    "rating": 0,
+    "source": "TVMaze",
+    "last_updated": "2025-11-09T14:26:32+07:00"
+  },
+  {
+    "id": "tvmaze-36116",
+    "title": "The Naked Office",
+    "year": 2010,
+    "description": "The Naked Office attempts to help businesses get back on track by stripping away their problems using a revolutionary approach – going to work stark naked. With the recession still in full swing and companies fighting to stay afloat, the series investigates whether working naked will help employees to break down relationship boundaries by increasing positivity and productivity and explore whether flashing the flesh is the ultimate office equalizer.",
+    "genres": [],
+    "rating": 0,
+    "source": "TVMaze",
+    "last_updated": "2025-11-09T14:26:32+07:00"
+  },
+  {
+    "id": "tvmaze-49531",
+    "title": "The Office: Blackmail",
+    "year": 2009,
+    "description": "Creed attempts to blackmail his co-workers.",
+    "genres": [],
+    "rating": 0,
+    "source": "TVMaze",
+    "last_updated": "2025-11-09T14:26:32+07:00"
+  }
+]
